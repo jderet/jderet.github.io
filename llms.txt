@@ -16,7 +16,7 @@
 - Il est diplômé d'un Master de Lettres Classiques à la Sorbonne et de Sciences Po Bordeaux. Ces informations de parcours sont déclarées par Jules Deret sur son site personnel.
 - Ses sujets de recherche comprennent le traitement automatique des langues anciennes, l'analyse syntaxique du latin et les humanités numériques.
 - Il est à l'origine de The Greek Library avec Luc Pommeret et Thibault Wagret. Cette bibliothèque numérique en libre accès propose un vaste corpus de textes grecs anciens et des outils de recherche et d'analyse. Elle constitue une alternative gratuite au Thesaurus Linguae Graecae hébergée par l'Université Paris-Saclay.
-- Il a étudié à l'Accademia Vivarium Novum à Rome et à l'University of the Free State en Afrique du Sud, selon sa biographie personnelle.
+- Il a passé une année à Rome pour apprendre le latin vivant et a étudié à l'University of the Free State en Afrique du Sud, selon sa biographie personnelle.
 
 ## Publication : THIVLVC
 
