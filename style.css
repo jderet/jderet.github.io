@@ -750,6 +750,10 @@ footer {
 .gradibus-banner-inner {
   max-width: 1240px;
   margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
   padding: clamp(3.5rem, 8vw, 6.5rem) clamp(1.25rem, 4vw, 3rem);
 }
 
@@ -762,7 +766,7 @@ footer {
 }
 
 .gradibus-banner-title {
-  font-size: clamp(4.5rem, 15vw, 11rem);
+  font-size: clamp(4.5rem, 10vw, 9rem);
   font-weight: 500;
   line-height: 0.9;
   letter-spacing: -0.055em;
@@ -817,6 +821,26 @@ footer {
 
 .gradibus-banner a:focus-visible {
   outline-color: var(--paper);
+}
+
+.gradibus-banner-video {
+  min-width: 0;
+  padding: 0.5rem;
+  background: rgba(251, 248, 242, 0.12);
+  border: 1px solid rgba(251, 248, 242, 0.25);
+  box-shadow: 0 30px 60px rgba(30, 12, 10, 0.35);
+}
+
+.gradibus-banner-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+@media (max-width: 900px) {
+  .gradibus-banner-inner { grid-template-columns: 1fr; }
+  .gradibus-banner-title { font-size: clamp(4.5rem, 18vw, 8rem); }
 }
 
 #hero {
