@@ -846,3 +846,146 @@ footer {
 #hero {
   min-height: 0;
 }
+
+/* Vesuvius Challenge banner, just below Gradibus on every page */
+main > #vesuvius.vesuvius-banner {
+  display: block;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  color: #efe6d4;
+  background:
+    radial-gradient(circle at 12% 15%, rgba(217, 178, 111, 0.18), transparent 50%),
+    radial-gradient(circle at 90% 90%, rgba(120, 61, 57, 0.35), transparent 55%),
+    #1c1814;
+  border-bottom: 1px solid #000;
+}
+
+.vesuvius-inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  padding: clamp(3.5rem, 8vw, 6rem) clamp(1.25rem, 4vw, 3rem);
+}
+
+.vesuvius-eyebrow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1rem;
+  margin-bottom: 1.3rem;
+  font: 600 0.8rem/1.3 Georgia, serif;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+  color: #d9b26f;
+}
+
+.vesuvius-badge {
+  padding: 0.35rem 0.75rem;
+  color: #1c1814;
+  background: #d9b26f;
+  letter-spacing: 0.14em;
+}
+
+.vesuvius-title {
+  color: #fbf8f2;
+  font-size: clamp(2.8rem, 6vw, 5.2rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  text-wrap: balance;
+  margin-bottom: 1.6rem;
+}
+
+.vesuvius-text > p:not(.vesuvius-eyebrow) {
+  max-width: 58ch;
+  font-size: 1.15rem;
+}
+
+.vesuvius-text > p + p {
+  margin-top: 1rem;
+}
+
+.vesuvius-text strong {
+  color: #fbf8f2;
+  font-weight: 600;
+}
+
+.vesuvius-text [lang="grc"] {
+  color: #d9b26f;
+  font-size: 1.1em;
+}
+
+.vesuvius-banner p a {
+  color: #fbf8f2;
+  text-decoration-color: rgba(217, 178, 111, 0.6);
+}
+
+.vesuvius-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 2rem;
+  margin-top: 2rem;
+}
+
+.vesuvius-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 56px;
+  padding: 0.7rem 1.8rem;
+  color: #1c1814;
+  background: #d9b26f;
+  font-size: 1.2rem;
+  font-weight: 600;
+  transition: transform 220ms ease, background 220ms ease;
+}
+
+.vesuvius-cta:hover {
+  color: #1c1814;
+  background: #e8c98d;
+  transform: translateY(-2px);
+}
+
+.vesuvius-more {
+  color: #efe6d4;
+  text-decoration: underline;
+  text-decoration-color: rgba(239, 230, 212, 0.45);
+  text-underline-offset: 0.2em;
+}
+
+.vesuvius-more:hover {
+  color: #fff;
+  text-decoration-color: currentColor;
+}
+
+.vesuvius-banner a:focus-visible {
+  outline-color: #d9b26f;
+}
+
+.vesuvius-figure {
+  min-width: 0;
+}
+
+.vesuvius-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(217, 178, 111, 0.35);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
+}
+
+.vesuvius-figure figcaption {
+  margin-top: 0.8rem;
+  color: rgba(239, 230, 212, 0.7);
+  font-size: 0.85rem;
+  font-style: italic;
+  text-align: right;
+}
+
+@media (max-width: 900px) {
+  .vesuvius-inner { grid-template-columns: 1fr; }
+}
